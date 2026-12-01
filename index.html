@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AVE-CROP Business Solutions Ltd | Practical & Innovative Agribusiness in Zambia</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-cream text-slate-800 font-sans antialiased selection:bg-forest-700 selection:text-white overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- FIXED TOP NAVIGATION BAR (Transparent over Hero, White on Scroll)     -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-forest-950/40 backdrop-blur-md border-b border-white/15 text-white transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <img 
+  src="images/1000000526.jpg.jpeg" 
+  alt="AVE-CROP Business Solutions Ltd Logo" 
+  class="w-11 h-11 rounded-2xl object-contain p-1 bg-white/10"
+/>
+          <div>
+            <span id="nav-brand-title" class="font-display font-extrabold text-xl tracking-tight text-white block leading-none transition-colors">
+              AVE-CROP
+            </span>
+            <span id="nav-brand-sub" class="text-[11px] font-semibold uppercase tracking-widest text-amber-300 block mt-1 transition-colors">
+              Business Solutions Ltd
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center space-x-1">
+          <a href="#about" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">About</a>
+          <a href="#products" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Products</a>
+          <a href="#projects" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Projects</a>
+          <a href="#gallery" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Gallery</a>
+          <a href="#customers" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Customers</a>
+          <a href="#cashflow" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Cash Flow</a>
+          <a href="#team" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Team</a>
+          <a href="#future" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Roadmap</a>
+          <a href="#vision" class="nav-link px-3 py-2 rounded-xl text-sm font-medium text-white/90 hover:text-amber-300 hover:bg-white/10 transition-colors">Vision</a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-forest-950 text-sm font-bold px-5 py-2.5 rounded-xl shadow-sm transition-all">
+            <span>Partner With Us</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-xl text-white hover:bg-white/10 focus:outline-none">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white text-slate-800 border-b border-slate-200 px-4 pt-2 pb-6 space-y-1 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">1. Company Background</a>
+      <a href="#products" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">2. Products &amp; Services</a>
+      <a href="#projects" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">3. Projects Completed</a>
+      <a href="#gallery" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">Media Gallery</a>
+      <a href="#customers" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">4. Our Customers</a>
+      <a href="#cashflow" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">5. Cash Flow &amp; Growth</a>
+      <a href="#team" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">6. Leadership Team</a>
+      <a href="#future" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">7. Future Plans &amp; Expansion</a>
+      <a href="#vision" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-forest-50 hover:text-forest-900">8. Vision, Mission &amp; Values</a>
+      <div class="pt-3">
+        <a href="#contact" class="mobile-nav-link block w-full text-center bg-forest-900 text-white font-semibold py-3 rounded-xl shadow">Let's Work Together</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- FULL-SCREEN HERO SECTION (COVERS ENTIRE SCREEN TOP TO BOTTOM)         -->
+  <!-- ===================================================================== -->
+  <section id="home" class="relative w-full min-h-screen bg-forest-950 text-white overflow-hidden flex items-center">
+    <div id="hero-slideshow" class="relative w-full min-h-screen flex items-center pt-20">
+      
+      <!-- Full-Viewport Slides Wrapper -->
+      <div id="hero-slides-track" class="absolute inset-0 w-full h-full">
+        <div class="hero-slide active-slide absolute inset-0 w-full h-full" data-index="0">
+          <img 
+            src="images/2.jpg" 
+            onerror="this.src='https://placehold.co/1920x1080/1B4332/FFFFFF?text=Fresh+Harvest+Solutions'"
+            alt="Smiling farmer with wooden crate of fresh harvested vegetables" 
+            class="w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-forest-950/90 via-forest-950/65 to-forest-950/35"></div>
+        </div>
+
+        <div class="hero-slide absolute inset-0 w-full h-full" data-index="1">
+          <img 
+            src="images/3.jpg" 
+            onerror="this.src='https://placehold.co/1920x1080/1B4332/FFFFFF?text=Livestock+%26+Farm+Support'"
+            alt="Healthy cattle grazing on lush green pasture" 
+            class="w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-forest-950/90 via-forest-950/65 to-forest-950/35"></div>
+        </div>
+
+        <div class="hero-slide absolute inset-0 w-full h-full" data-index="2">
+          <img 
+            src="images/1.jpg" 
+            onerror="this.src='https://placehold.co/1920x1080/1B4332/FFFFFF?text=Drip+Irrigation+%26+Solar+Pumps'"
+            alt="Sunlit green agricultural crop rows" 
+            class="w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-forest-950/90 via-forest-950/65 to-forest-950/35"></div>
+        </div>
+
+        <div class="hero-slide absolute inset-0 w-full h-full" data-index="3">
+          <img 
+            src="images/15.jpg" 
+            onerror="this.src='https://placehold.co/1920x1080/1B4332/FFFFFF?text=Seedling+Trays+%26+Nurseries'"
+            alt="Seedling trays and green nursery plants" 
+            class="w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-forest-950/90 via-forest-950/65 to-forest-950/35"></div>
+        </div>
+
+        <div class="hero-slide absolute inset-0 w-full h-full" data-index="4">
+          <img 
+            src="images/14.jpg" 
+            onerror="this.src='https://placehold.co/1920x1080/1B4332/FFFFFF?text=Trusted+Farmer+Partnerships'"
+            alt="Farmers collaborating and shaking hands in the field" 
+            class="w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-forest-950/90 via-forest-950/65 to-forest-950/35"></div>
+        </div>
+      </div>
+
+      <!-- Foreground Content -->
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full flex flex-col justify-between min-h-[calc(100vh-5rem)]">
+        <div class="grid lg:grid-cols-12 gap-10 items-center my-auto">
+          <div class="lg:col-span-8 space-y-6 animate-fade-up">
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-amber-300 text-xs sm:text-sm font-semibold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+              <span>Zambian-Owned Agribusiness • Established 2023</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl leading-[1.12] tracking-tight text-white">
+              Practical, Affordable &amp; <span class="text-amber-400">Innovative Agricultural</span> Solutions for Zambia &amp; Africa
+            </h1>
+
+            <p class="text-base sm:text-lg lg:text-xl text-slate-200 max-w-2xl leading-relaxed">
+              Empowering small-scale, emerging, and commercial farmers with modern irrigation systems, solar water pumps, seedling trays, precision planters, and expert technical support.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#products" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-forest-950 font-bold px-7 py-4 rounded-2xl shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-0.5">
+                <span>Explore Solutions</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+              <a href="#gallery" class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-md text-white border border-white/30 font-semibold px-7 py-4 rounded-2xl transition-all">
+                <span>View Gallery</span>
+              </a>
+            </div>
+
+            <div class="pt-2 flex items-center gap-3 text-sm text-forest-100">
+              <span class="px-2.5 py-1 rounded-lg bg-forest-800/90 border border-forest-600/50 font-mono text-xs text-amber-300" id="slide-counter">01 / 05</span>
+              <span id="slide-caption" class="font-medium">Fresh Produce &amp; High-Yield Crop Production</span>
+            </div>
+          </div>
+
+          <!-- Right Floating Pitch Deck Highlights Card -->
+          <div class="lg:col-span-4 hidden lg:block">
+            <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-6 shadow-2xl space-y-5">
+              <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Corporate Overview</p>
+                  <h2 class="font-display font-bold text-lg text-white">AVECROP Impact Focus</h2>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="space-y-3.5 text-sm">
+                <div class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-forest-700 text-amber-300 flex items-center justify-center shrink-0 text-xs font-bold mt-0.5">✓</span>
+                  <p class="text-slate-100"><strong class="text-white">Higher Productivity:</strong> Modern nursery trays, onion planters &amp; farm machinery.</p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-forest-700 text-amber-300 flex items-center justify-center shrink-0 text-xs font-bold mt-0.5">✓</span>
+                  <p class="text-slate-100"><strong class="text-white">Water &amp; Energy Efficiency:</strong> Drip irrigation &amp; solar-powered water pumps.</p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-full bg-forest-700 text-amber-300 flex items-center justify-center shrink-0 text-xs font-bold mt-0.5">✓</span>
+                  <p class="text-slate-100"><strong class="text-white">End-to-End Support:</strong> Installation, farmer training &amp; reliable inputs across Zambia.</p>
+                </div>
+              </div>
+
+              <div class="pt-2">
+                <a href="#projects" class="block w-full text-center py-2.5 rounded-xl bg-white text-forest-900 font-bold text-xs uppercase tracking-wider hover:bg-amber-400 transition-colors">
+                  View Completed Projects →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Slideshow Controls Pinned to Bottom of Viewport -->
+        <div class="pt-6 pb-2 border-t border-white/15 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-2.5" role="tablist" aria-label="Hero Slides">
+            <button type="button" class="hero-dot w-8 h-2.5 rounded-full bg-amber-400 transition-all" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all" data-slide="2" aria-label="Slide 3"></button>
+            <button type="button" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all" data-slide="3" aria-label="Slide 4"></button>
+            <button type="button" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all" data-slide="4" aria-label="Slide 5"></button>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button id="hero-prev" type="button" aria-label="Previous Slide" class="p-3 rounded-xl bg-white/10 hover:bg-white/25 border border-white/20 text-white transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button id="hero-next" type="button" aria-label="Next Slide" class="p-3 rounded-xl bg-white/10 hover:bg-white/25 border border-white/20 text-white transition-colors">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 1: COMPANY BACKGROUND                                         -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-20 lg:py-28 bg-organic-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-tl-[80px] rounded-br-[80px] rounded-tr-3xl rounded-bl-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/5]">
+            <img 
+              src="images/18.jpg" 
+              onerror="this.src='https://placehold.co/800x1000/2D6A4F/FFFFFF?text=AVECROP+Zambia'"
+              alt="Farmer holding crate of fresh vegetables" 
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-forest-950/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 text-white">
+              <p class="text-xs uppercase tracking-widest text-amber-300 font-bold">Zambia • Est. 2023</p>
+              <p class="font-display font-bold text-lg mt-1">Bridging the Gap in Modern Agribusiness</p>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-6 -right-4 sm:right-6 bg-forest-900 text-white p-5 rounded-3xl shadow-xl border border-forest-700 max-w-[220px]">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-amber-500 text-forest-950 font-display font-extrabold flex items-center justify-center text-lg">
+                2023
+              </div>
+              <div>
+                <p class="text-xs text-forest-100 uppercase font-semibold">Founded In</p>
+                <p class="font-display font-bold text-base">Lusaka, Zambia</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 text-xs font-bold uppercase tracking-wider">
+            <span>01. Company Background</span>
+          </div>
+
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900 leading-tight">
+            Transforming Farming Challenges into Sustainable Profitability
+          </h2>
+
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            <strong class="text-forest-900">AVECROP BUSINESS SOLUTIONS LIMITED</strong> is a Zambian-owned agribusiness company established in 2023 with the aim of providing practical, affordable, and innovative agricultural solutions to farmers and stakeholders across the agricultural sector.
+          </p>
+
+          <p class="text-slate-600 text-base leading-relaxed">
+            The company was founded to directly respond to major challenges faced by farmers—including limited access to modern farming technologies, efficient irrigation systems, quality agricultural inputs, appropriate equipment, and hands-on technical support.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-forest-600 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-700 flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-forest-900 text-base">Improve Productivity</h3>
+              <p class="text-sm text-slate-600 mt-1">Equipping farms with high-germination seedling trays, precision planters, and reliable tools.</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-forest-600 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-forest-900 text-base">Reduce Production Costs</h3>
+              <p class="text-sm text-slate-600 mt-1">Cutting fuel and labour overhead through solar water pumping and mechanised planting.</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-forest-600 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-forest-50 text-forest-700 flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-forest-900 text-base">Increase Profitability</h3>
+              <p class="text-sm text-slate-600 mt-1">Delivering affordable, high-ROI agricultural solutions tailored for local farming realities.</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-forest-600 transition-colors">
+              <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-3">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-forest-900 text-base">Sustainable Growth</h3>
+              <p class="text-sm text-slate-600 mt-1">Scaling from a trusted Zambian provider into a recognized Pan-African agribusiness brand.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: PRODUCTS & SERVICES (ALL 10 OFFERINGS, FILTERABLE)         -->
+  <!-- ===================================================================== -->
+  <section id="products" class="py-20 lg:py-28 bg-white border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 text-xs font-bold uppercase tracking-wider">
+          <span>02. Our Products &amp; Services</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900">
+          Comprehensive Agricultural Equipment, Inputs &amp; Support
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Ten specialized product lines and advisory services designed to modernize crop production and water management.
+        </p>
+      </div>
+
+      <!-- Interactive Category Filter Pills -->
+      <div class="flex flex-wrap justify-center gap-2.5 mt-10" id="product-filters">
+        <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-forest-900 text-white shadow-sm transition-all">
+          All Solutions (10)
+        </button>
+        <button type="button" data-filter="irrigation" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-forest-50 hover:text-forest-900 transition-all">
+          Water &amp; Solar Irrigation
+        </button>
+        <button type="button" data-filter="equipment" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-forest-50 hover:text-forest-900 transition-all">
+          Nursery &amp; Machinery
+        </button>
+        <button type="button" data-filter="inputs" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-forest-50 hover:text-forest-900 transition-all">
+          Inputs &amp; Distribution
+        </button>
+        <button type="button" data-filter="services" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-forest-50 hover:text-forest-900 transition-all">
+          Advisory &amp; Installation
+        </button>
+      </div>
+
+      <!-- 10 Products & Services Grid -->
+      <div id="products-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 mt-12"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: PROJECTS COMPLETED & EXPERIENCE (SLIDESHOW + 5 MILESTONES) -->
+  <!-- ===================================================================== -->
+  <section id="projects" class="py-20 lg:py-28 bg-forest-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div class="space-y-3 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-amber-300 text-xs font-bold uppercase tracking-wider">
+            <span>03. Projects Completed &amp; Experience</span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+            Proven Field Execution Across Zambia
+          </h2>
+          <p class="text-slate-300 text-base sm:text-lg">
+            AVECROP has already undertaken and supplied practical agricultural solutions suited to local farming conditions.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button id="proj-prev" type="button" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-sm font-semibold flex items-center gap-2 transition-colors">
+            <span>← Prev</span>
+          </button>
+          <button id="proj-next" type="button" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-forest-950 text-sm font-bold flex items-center gap-2 transition-colors">
+            <span>Next Project →</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Interactive Visual Showcase Card -->
+        <div class="lg:col-span-6 bg-forest-900/80 border border-forest-700/60 rounded-3xl overflow-hidden flex flex-col justify-between shadow-2xl">
+          <div class="relative h-72 sm:h-80 overflow-hidden">
+            <img 
+              id="proj-image" 
+              src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1000&q=85" 
+              alt="Completed Project Showcase" 
+              class="w-full h-full object-cover transition-all duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-forest-950 via-forest-950/30 to-transparent"></div>
+            <span id="proj-badge" class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-amber-500 text-forest-950 text-xs font-extrabold uppercase tracking-wider">
+              Project Milestone 01
+            </span>
+          </div>
+          <div class="p-6 sm:p-8 space-y-3">
+            <h3 id="proj-title" class="font-display font-bold text-2xl text-white">
+              Supply of Seedling Trays for Nursery &amp; Crop Production
+            </h3>
+            <p id="proj-desc" class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Delivered durable multi-cell propagation trays enabling farmers to achieve uniform germination, stronger root systems, and higher transplant survival rates.
+            </p>
+            <div class="pt-3 flex items-center justify-between text-xs text-amber-300 font-semibold border-t border-white/10">
+              <span id="proj-impact">Impact: Higher Seedling Survival &amp; Uniform Growth</span>
+              <span id="proj-step">1 / 5</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive 5-Milestone Selector List -->
+        <div class="lg:col-span-6 flex flex-col justify-between gap-3" id="project-milestones-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- MEDIA GALLERY SECTION (FILTERABLE PHOTO GALLERY + LIGHTBOX MODAL)     -->
+  <!-- ===================================================================== -->
+  <section id="gallery" class="py-20 lg:py-28 bg-white border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 text-xs font-bold uppercase tracking-wider">
+          <span>Agribusiness Media Gallery</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900">
+          Field Operations, Crop Production &amp; Farm Solutions
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Browse highlights across nursery propagation, irrigation, livestock support, and farmer partnerships. Click any photo to view full size.
+        </p>
+      </div>
+
+      <!-- Gallery Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-2.5 mt-10" id="gallery-filters">
+        <button type="button" data-gallery-filter="all" class="gallery-filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-forest-900 text-white shadow-sm transition-all">
+          All Photos (8)
+        </button>
+        <button type="button" data-gallery-filter="crops" class="gallery-filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-forest-50 hover:text-forest-900 transition-all">
+          Crops &amp; Nurseries
+        </button>
+        <button type="button" data-gallery-filter="irrigation" class="gallery-filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-forest-50 hover:text-forest-900 transition-all">
+          Irrigation &amp; Solar
+        </button>
+        <button type="button" data-gallery-filter="livestock" class="gallery-filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-forest-50 hover:text-forest-900 transition-all">
+          Livestock &amp; Partnerships
+        </button>
+      </div>
+
+      <!-- Responsive Gallery Grid -->
+      <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal for Viewing Gallery Images -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-forest-950/95 backdrop-blur-md flex items-center justify-center p-4">
+    <button id="lightbox-close" type="button" aria-label="Close Gallery Preview" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center text-xl font-bold transition-colors">
+      ✕
+    </button>
+    <div class="max-w-4xl w-full bg-forest-900 border border-forest-700 rounded-3xl overflow-hidden shadow-2xl">
+      <div class="max-h-[72vh] overflow-hidden bg-black flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="" class="w-full max-h-[72vh] object-contain" />
+      </div>
+      <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <span id="lightbox-category" class="text-xs font-bold uppercase tracking-wider text-amber-400"></span>
+          <h3 id="lightbox-title" class="font-display font-bold text-lg text-white mt-0.5"></h3>
+          <p id="lightbox-desc" class="text-xs sm:text-sm text-slate-300 mt-1"></p>
+        </div>
+        <a href="#contact" id="lightbox-cta" class="shrink-0 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-forest-950 font-bold text-xs uppercase tracking-wider transition-colors">
+          Inquire About This →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 4: OUR CUSTOMERS (ALL 11 SEGMENTS)                            -->
+  <!-- ===================================================================== -->
+  <section id="customers" class="py-20 lg:py-28 bg-organic-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 text-xs font-bold uppercase tracking-wider">
+            <span>04. Our Customers</span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900 leading-tight">
+            Serving Every Tier of the Agricultural Value Chain
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Our objective is to build long-term relationships with customers by providing reliable products, competitive pricing, technical support, and dependable after-sales service.
+          </p>
+
+          <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white aspect-[16/10]">
+            <img 
+              src="images/1000000502.jpg.jpeg" 
+              alt="Farmers partnership handshake" 
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent flex items-end p-5">
+              <p class="text-white font-display font-bold text-sm">
+                Trusted by individual growers, cooperatives, NGOs &amp; national institutions
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- All 11 Customer Segments Grid -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
+            <h3 class="font-display font-bold text-lg text-forest-900 mb-5 flex items-center justify-between">
+              <span>Target &amp; Existing Customer Segments</span>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-amber-100 text-amber-800">11 Sectors Served</span>
+            </h3>
+            <div id="customers-grid" class="grid sm:grid-cols-2 gap-3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 5: CASH FLOW MODEL & GROWTH BENCHMARKS                        -->
+  <!-- ===================================================================== -->
+  <section id="cashflow" class="py-20 lg:py-28 bg-white border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 text-xs font-bold uppercase tracking-wider">
+          <span>05. Our Cash Flow &amp; Financial Strategy</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900">
+          Sustainable Revenue Streams &amp; Disciplined Reinvestment
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          AVECROP generates cash through diversified agricultural product sales, turnkey installations, and institutional supply contracts while reinvesting profits into stock, staff, and expansion.
+        </p>
+      </div>
+
+      <!-- Pitch Deck Benchmark Metrics Bar -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 mb-12">
+        <div class="bg-forest-900 text-white p-5 rounded-2xl text-center shadow-md">
+          <span class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400 block">50%</span>
+          <span class="text-xs text-forest-100 font-medium mt-1.5 block">Core Equipment &amp; Input Sales Focus</span>
+        </div>
+        <div class="bg-forest-800 text-white p-5 rounded-2xl text-center shadow-md">
+          <span class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400 block">39%</span>
+          <span class="text-xs text-forest-100 font-medium mt-1.5 block">Irrigation &amp; Solar Pumping Growth</span>
+        </div>
+        <div class="bg-forest-800 text-white p-5 rounded-2xl text-center shadow-md">
+          <span class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400 block">38%</span>
+          <span class="text-xs text-forest-100 font-medium mt-1.5 block">Institutional &amp; Project Contracts</span>
+        </div>
+        <div class="bg-forest-800 text-white p-5 rounded-2xl text-center shadow-md">
+          <span class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400 block">35%</span>
+          <span class="text-xs text-forest-100 font-medium mt-1.5 block">Profit Reinvestment &amp; Inventory</span>
+        </div>
+        <div class="col-span-2 sm:col-span-1 bg-forest-700 text-white p-5 rounded-2xl text-center shadow-md">
+          <span class="font-display font-extrabold text-3xl sm:text-4xl text-amber-300 block">15%</span>
+          <span class="text-xs text-forest-100 font-medium mt-1.5 block">Technical &amp; Advisory Services</span>
+        </div>
+      </div>
+
+      <!-- Two-Column Inflows vs Outflows Breakdown -->
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-forest-50/70 border border-forest-200 rounded-3xl p-6 sm:p-8">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-11 h-11 rounded-2xl bg-forest-700 text-white flex items-center justify-center font-bold text-xl">
+              +
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-xl text-forest-900">Main Cash Inflows</h3>
+              <p class="text-xs text-forest-700 font-medium">9 Diversified Revenue Channels</p>
+            </div>
+          </div>
+          <ul id="inflows-list" class="space-y-3 text-sm text-slate-700"></ul>
+        </div>
+
+        <div class="bg-amber-50/60 border border-amber-200/80 rounded-3xl p-6 sm:p-8">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-11 h-11 rounded-2xl bg-amber-500 text-forest-950 flex items-center justify-center font-bold text-xl">
+              −
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-xl text-forest-900">Main Cash Outflows</h3>
+              <p class="text-xs text-amber-800 font-medium">11 Operational &amp; Expansion Allocations</p>
+            </div>
+          </div>
+          <ul id="outflows-list" class="space-y-3 text-sm text-slate-700"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 6: LEADERSHIP TEAM (ALL 5 EXECUTIVES)                         -->
+  <!-- ===================================================================== -->
+  <section id="team" class="py-20 lg:py-28 bg-organic-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-14">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 text-xs font-bold uppercase tracking-wider">
+          <span>06. Our Leadership Team</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900">
+          Committed Leadership Driving Agricultural Excellence
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Supported by a dedicated management team with plans to expand across sales, technical services, agronomy, logistics, and business development.
+        </p>
+      </div>
+
+      <div id="team-grid" class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 7: FUTURE PROJECTS & 10-POINT EXPANSION ROADMAP               -->
+  <!-- ===================================================================== -->
+  <section id="future" class="py-20 lg:py-28 bg-white border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div class="space-y-3 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 text-xs font-bold uppercase tracking-wider">
+            <span>07. Future Projects &amp; Expansion Plans</span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest-900">
+            10 Strategic Pillars for Scaling Across Zambia &amp; Africa
+          </h2>
+        </div>
+        <p class="text-sm font-semibold text-forest-700 bg-forest-50 px-4 py-2.5 rounded-xl border border-forest-200">
+          Growth Path: Local Presence → National Expansion → Regional Pan-African Agribusiness
+        </p>
+      </div>
+
+      <div id="roadmap-grid" class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 8: VISION, MISSION, LONG-TERM GOAL & 7 CORE VALUES            -->
+  <!-- ===================================================================== -->
+  <section id="vision" class="py-20 lg:py-28 bg-forest-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <div class="text-center max-w-3xl mx-auto space-y-4">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-amber-300 text-xs font-bold uppercase tracking-wider">
+          <span>08. Vision, Mission &amp; Core Values</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">
+          Guided by Purpose, Built for Long-Term Impact
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <div class="bg-forest-950/70 border border-forest-700/70 rounded-3xl p-7 space-y-3">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Our Vision</span>
+          <h3 class="font-display font-bold text-xl text-white">Leading African Agribusiness</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            To become a leading agricultural solutions company
+in Zambia and a trusted African agribusiness brand,
+empowering farmers with affordable technology.
+quality agricultural inputs, knowledge and market
+opportunities.
+          </p>
+        </div>
+
+        <div class="bg-forest-950/70 border border-forest-700/70 rounded-3xl p-7 space-y-3">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Our Mission</span>
+          <h3 class="font-display font-bold text-xl text-white">Productivity &amp; Food Security</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            To provide innovative, affordable and sustainable agricultural
+solutions that improve farmers' productivity. profitability and
+livelihoods while contributing to food security and agricultural
+development.
+        </div>
+
+        <div class="bg-forest-950/70 border border-forest-700/70 rounded-3xl p-7 space-y-3">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Our Long-Term Goal</span>
+          <h3 class="font-display font-bold text-xl text-white">Complete Farming Solutions</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            The long-term goal of AVECROP BUSINESS SOLUTIONS LIMITED is to
+build a financially strong professionally managed and scalable
+agribusiness that serves farmers throughout Zambia and
+eventually across Africa.
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-display font-bold text-xl text-center text-amber-300 mb-8">
+          7 Core Principles Guiding AVECROP Business Solutions Ltd
+        </h3>
+        <div id="values-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 9: CONCLUSION & "LET'S WORK TOGETHER!" CONTACT SECTION        -->
+  <!-- ===================================================================== -->
+  <section id="contact" class="py-20 lg:py-28 bg-organic-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-[32px] shadow-xl border border-slate-200/80 overflow-hidden grid lg:grid-cols-12">
+        <div class="lg:col-span-6 bg-forest-950 text-white p-8 sm:p-12 flex flex-col justify-between space-y-8">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold uppercase tracking-wider">
+              <span>09. Conclusion &amp; Partnership</span>
+            </div>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white leading-tight">
+              Thank You — <span class="text-amber-400">Let's Work Together!</span>
+            </h2>
+            <p class="text-slate-300 text-base leading-relaxed">
+              AVECROP BUSINESS SOLUTIONS LIMITED has established a
+foundation in the agricultural solutions sector and has already
+gained practical experience through projects involving seedling
+trays, drip irrigation, solar onion planters and other
+agricultural products and services.
+With increased investment, strategic partnerships. stronger
+distribution networks and continued connnnitnnent to customers,
+the company has significant potential for growth
+Our ambition is simple: to make modern agricultural solutions
+more accessible to farmers and to build AVECROP into a
+respected and sustainable African agribusiness.
+            </p>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              With strategic partnerships, investment, and stronger distribution networks, we are making modern agricultural solutions accessible to every farmer.
+            </p>
+          </div>
+
+          <div class="space-y-4 pt-6 border-t border-white/15 text-sm">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-forest-800 text-amber-400 flex items-center justify-center font-bold">📍</span>
+              <div>
+                <p class="text-xs text-slate-400">Headquarters &amp; Operations</p>
+                <p class="font-semibold text-white">Zambia (Serving All Provinces &amp; Regional Markets)</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-forest-800 text-amber-400 flex items-center justify-center font-bold">🌾</span>
+              <div>
+                <p class="text-xs text-slate-400">Inquiries &amp; Partnerships</p>
+                <p class="font-semibold text-white">Equipment Orders • Institutional Supply • Investment</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 p-8 sm:p-12">
+          <h3 class="font-display font-bold text-2xl text-forest-900 mb-2">
+            Start a Conversation With Our Team
+          </h3>
+          <p class="text-sm text-slate-600 mb-6">
+            Select your area of interest or request a quotation for agricultural equipment and installation.
+          </p>
+
+          <form id="partner-form" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="full-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                <input type="text" id="full-name" required placeholder="e.g. Banda Mwale" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-700 focus:ring-2 focus:ring-forest-700/20 outline-none text-sm" />
+              </div>
+              <div>
+                <label for="org-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Farm / Organization</label>
+                <input type="text" id="org-name" placeholder="e.g. Green Valley Cooperative" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-700 focus:ring-2 focus:ring-forest-700/20 outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="contact-info" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone or Email *</label>
+                <input type="text" id="contact-info" required placeholder="+260 ... or email@domain.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-700 focus:ring-2 focus:ring-forest-700/20 outline-none text-sm" />
+              </div>
+              <div>
+                <label for="inquiry-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Area of Interest</label>
+                <select id="inquiry-type" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-700 focus:ring-2 focus:ring-forest-700/20 outline-none text-sm bg-white">
+                  <option value="Drip Irrigation & Solar Pumps">Drip Irrigation &amp; Solar Pumps</option>
+                  <option value="Seedling Trays & Onion Planters">Seedling Trays &amp; Onion Planters</option>
+                  <option value="Fertilizers & Farm Inputs">Fertilizers &amp; Farm Inputs</option>
+                  <option value="Institutional / NGO Supply Contract">Institutional / NGO Supply Contract</option>
+                  <option value="Strategic Partnership & Investment">Strategic Partnership &amp; Investment</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Project Details or Message *</label>
+              <textarea id="message" rows="4" required placeholder="Tell us about your farm size, equipment requirements, or partnership goals..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-forest-700 focus:ring-2 focus:ring-forest-700/20 outline-none text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-forest-900 hover:bg-forest-700 text-white font-bold text-sm uppercase tracking-wider shadow-md transition-all">
+              Send Inquiry to AVECROP →
+            </button>
+
+            <div id="form-feedback" class="hidden p-4 rounded-xl bg-forest-50 border border-forest-300 text-forest-900 text-sm font-medium"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-forest-950 text-slate-300 py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+         <img 
+  src="images/1000000526.jpg.jpeg" 
+  alt="AVE-CROP Business Solutions Ltd Logo" 
+  class="w-11 h-11 rounded-2xl object-contain p-1 bg-white/10"
+/>
+        <div>
+          <p class="font-display font-bold text-white text-sm">AVECROP BUSINESS SOLUTIONS LIMITED</p>
+          <p class="text-xs text-slate-400">Practical, Affordable &amp; Innovative Agricultural Solutions • Est. 2023</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap justify-center gap-5 text-xs font-medium">
+        <a href="#home" class="hover:text-amber-400 transition-colors">Top</a>
+        <a href="#about" class="hover:text-amber-400 transition-colors">About</a>
+        <a href="#products" class="hover:text-amber-400 transition-colors">Products</a>
+        <a href="#projects" class="hover:text-amber-400 transition-colors">Projects</a>
+        <a href="#gallery" class="hover:text-amber-400 transition-colors">Gallery</a>
+        <a href="#team" class="hover:text-amber-400 transition-colors">Team</a>
+        <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
